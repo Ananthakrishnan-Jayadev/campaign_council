@@ -1,0 +1,54 @@
+@import 'tailwindcss';
+@config '../tailwind.config.js';
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  --color-bg-default: #14120d;
+  --color-bg-card: #1e1b14;
+  --color-text-main: #efe9db;
+  --color-text-secondary: #a89e89;
+  --color-border-default: #332c20;
+  --color-accent: #3e9a9a;
+  --color-council-success: #84a05e;
+  --color-council-warning: #d8a93e;
+  --color-council-veto: #c0563f;
+}
+
+:root {
+  font: 16px/145% var(--font-sans);
+  color: var(--color-text-main);
+  background: var(--color-bg-default);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+  background:
+    radial-gradient(circle at 20% 0%, color-mix(in srgb, var(--color-accent) 16%, transparent), transparent 34rem),
+    radial-gradient(circle at 80% 20%, color-mix(in srgb, var(--color-accent) 7%, transparent), transparent 28rem),
+    var(--color-bg-default);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
